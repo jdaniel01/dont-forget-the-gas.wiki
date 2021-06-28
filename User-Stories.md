@@ -5,12 +5,12 @@
 
 # Registered & Logged-in Users
 ## Profile
-* users are able to view their profile page that shows 
-** active or upcoming trips with trip details
-** user vehicle information
-** active/incomplete lists/todos which can be ordered by importance, tag or due date/time.
+* users are able to view their profile page that shows:
+  * active or upcoming trips with trip details
+  * user vehicle information
+  * active/incomplete lists/todos which can be ordered by importance, tag or due date/time.
 * users are able to update account information:
-  ** email address
-  ** username
-  ** password
-  ** vehicle information
+  * email address
+  * username
+  * password
+  * vehicle information
