@@ -1,4 +1,4 @@
-#Unregistered/Logged-out Users
+# Unregistered/Logged-out Users
 *users are able to register with DFTG with a unique username, valid email address and password.
 *users are able to view a generic splash page that highlights site functionality
 *user can sign in to a demo user account to experience site features
