@@ -1,4 +1,4 @@
-This is a very rough Database schema you can paste into https://dbdiagram.io/ to view. Else I will make prettier by turn in time.
+# Database Models
 
 # State
   * id int [pk, increment]
@@ -100,7 +100,6 @@ This is a very rough Database schema you can paste into https://dbdiagram.io/ to
 # Table Relationships
   * > many-to-one
   * < one-to-many
-  * - one-to-one
 
 * users.current_city > cities.id
 * cities.state_id > states.id
