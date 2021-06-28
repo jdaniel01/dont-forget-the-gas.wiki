@@ -10,7 +10,7 @@
 ** user vehicle information
 ** active/incomplete lists/todos which can be ordered by importance, tag or due date/time.
 * users are able to update account information:
-** email address
-** username
-** password
-** vehicle information
+  ** email address
+  ** username
+  ** password
+  ** vehicle information
