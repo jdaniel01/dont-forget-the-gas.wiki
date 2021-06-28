@@ -102,24 +102,24 @@ This is a very rough Database schema you can paste into https://dbdiagram.io/ to
   * < one-to-many
   * - one-to-one
 
-Ref: users.current_city > cities.id
-Ref: cities.state_id > states.id
-Ref: vehicles.owner > users.id
-Ref: lists.list_type > list_types.id
-Ref: lists.owner > users.id
-Ref: items.list_id > lists.id
-Ref: shares.list_id > lists.id
-Ref: shares.authorized > users.id
-Ref: stops.city_id > cities.id
-Ref: trips.vehicle_id > vehicles.id
-Ref: trips.start_city > cities.id
-Ref: trips.end_city > cities.id
-Ref: stops.trip_id > trips.id
-Ref: photos.trip_id > trips.id
-Ref: photos.stop_id > stops.id
-Ref: companions.trip_id > trips.id
-Ref: companions.companion_id > users.id
-Ref: comments.trip_id > trips.id
-Ref: comments.stop_id > stops.id
-Ref: comments.photo_id > photos.id
-Ref: comments.author > users.id
+* users.current_city > cities.id
+* cities.state_id > states.id
+* vehicles.owner > users.id
+* lists.list_type > list_types.id
+* lists.owner > users.id
+* items.list_id > lists.id
+* shares.list_id > lists.id
+* shares.authorized > users.id
+* stops.city_id > cities.id
+* trips.vehicle_id > vehicles.id
+* trips.start_city > cities.id
+* trips.end_city > cities.id
+* stops.trip_id > trips.id
+* photos.trip_id > trips.id
+* photos.stop_id > stops.id
+* companions.trip_id > trips.id
+* companions.companion_id > users.id
+* comments.trip_id > trips.id
+* comments.stop_id > stops.id
+* comments.photo_id > photos.id
+* comments.author > users.id
