@@ -43,5 +43,7 @@
 * users can add/remove lists to current trips
   * Removing a list from a trip should not delete a list
 
-
+## Search
+* Users can search site-wide for trips, stops, lists, items, photos, and users using a search bar located in the nav bar
+  * Search bar can be filtered by the same, asc/desc, date and number of results.
 
