@@ -15,7 +15,7 @@ This is a very rough Database schema you can paste into https://dbdiagram.io/ to
    * updated_at timestamp
 
  
-# Table users
+# User
   * id int [pk, increment] // auto-increment
   * username varchar
   * driving boolean
@@ -24,7 +24,7 @@ This is a very rough Database schema you can paste into https://dbdiagram.io/ to
   * current_city int
   * about varchar
 
-# Table vehicles
+# Vehicle
   * id int [pk, increment]
   * make string
   * model string
@@ -37,32 +37,32 @@ This is a very rough Database schema you can paste into https://dbdiagram.io/ to
   * engine string
   * transmission string
 
-Table list_types
+# List Type
   * id int [pk, increment]
   * name varchar
   * description text
   * color string
 
-# Table lists
+# List
   * id int [pk, increment]
   * name varchar
   * list_type int 
   * owner int
   * notes text
 
-# Table items
+# Item
   * id int [pk, increment]
   * name varchar
   * list_id int
   * notes text
   * due_date datetime
 
-# Table shares
+# Share
   * id int [pk, increment]
   * list_id int
   * authorized int
 
-# Table trips
+# Trip
   * id int [pk, increment]
   * vehicle_id int 
   * start_city int
@@ -70,24 +70,24 @@ Table list_types
   * distance float
   * description text
 
-# Table stops
+# Stop
   * id int [pk, increment]
   * trip_id int
   * city_id int
   * notes text
 
-# Table photos
+# Photo
   * id int [pk, increment]
   * url text
   * trip_id int
   * stop_id int
 
-# Table companions
+# Companion
   * id int [pk, increment]
   * trip_id int
   * companion_id int
 
-# Table comments 
+# Comment 
   * id int [pk, increment]
   * title varchar
   * body varchar
