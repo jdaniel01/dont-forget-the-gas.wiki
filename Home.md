@@ -5,4 +5,5 @@
 ## [MVP List](https://github.com/jdaniel01/dont-forget-the-gas/wiki/MVP-List)
   * A list of the MVPs for this project.
 
-## [User Stories](User Stories)
+## [User Stories](https://github.com/jdaniel01/dont-forget-the-gas/wiki/User-Stories)
+  * Functionality of the site from the user's perspective.
