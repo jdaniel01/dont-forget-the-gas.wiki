@@ -98,8 +98,8 @@
 
 
 # Table Relationships
-  * > many-to-one
-  * < one-to-many
+  * (>) many-to-one
+  * (<) one-to-many
 
 * users.current_city > cities.id
 * cities.state_id > states.id
